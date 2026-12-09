@@ -126,7 +126,3 @@ curl -X POST localhost:8000/api/v1/agent/chat -H 'content-type: application/json
 ```bash
 uv run pytest
 ```
-
-## 免责声明
-
-本项目的成品及其所有代码为针对面试应聘作业开发，并非针对商业用途开发，开发者（本人）对本项目的成品及其代码用于商业用途所造成的一切后果及损失不承担任何责任。
