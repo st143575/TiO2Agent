@@ -159,7 +159,7 @@ class AgentRunner:
             if final is not None:
                 answer, problems = build_answer(final, ctx.ledger)
                 warnings += problems
-                logger.info("agent answered in %d LLM calls, %d tool calls", usage.llm_calls, len(steps))
+                logger.info("Agent 在 %d 次 LLM 调用和 %d 次工具调用后生成了回答", usage.llm_calls, len(steps))
                 return AgentRun(answer, steps, usage, warnings, model_name)
             # invalid final answer: tell the model what is wrong and let it try again
             for i, call in enumerate(final_calls):

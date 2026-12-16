@@ -1,0 +1,120 @@
+[
+  {
+    "id": "doc_1321622b9349-f0001",
+    "doc_id": "doc_1321622b9349",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "pH",
+    "name_raw": null,
+    "value": null,
+    "low": 2.0,
+    "high": 3.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "pH值为2-3",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "2-3",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_1321622b9349-f0002",
+    "doc_id": "doc_1321622b9349",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "pH",
+    "name_raw": null,
+    "value": 2.0,
+    "low": 2.0,
+    "high": 2.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "步骤4",
+    "qualifier": null,
+    "evidence": "pH值为2",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "2",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_1321622b9349-f0003",
+    "doc_id": "doc_1321622b9349",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "pH",
+    "name_raw": null,
+    "value": 3.0,
+    "low": 3.0,
+    "high": 3.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "步骤4",
+    "qualifier": null,
+    "evidence": "pH值为3",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "3",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_1321622b9349-f0004",
+    "doc_id": "doc_1321622b9349",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "pH",
+    "name_raw": null,
+    "value": 3.0,
+    "low": 3.0,
+    "high": 3.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "步骤4",
+    "qualifier": null,
+    "evidence": "pH值为3",
+    "paragraph_ids": [
+      "0044"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      6
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "3",
+    "citation": "说明书[0044]"
+  }
+]

@@ -1,0 +1,3622 @@
+[
+  {
+    "id": "doc_29b35b102e3d-f0001",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": null,
+    "low": 45.0,
+    "high": 65.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "二氧化钛45-65份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "45-65份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0002",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "去离子水",
+    "name_raw": null,
+    "value": null,
+    "low": 40.0,
+    "high": 50.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "去离子水40-50份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "40-50份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0003",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": null,
+    "low": 0.5,
+    "high": 0.9,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "分散剂0.5-0.9份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "0.5-0.9份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0004",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": null,
+    "low": 25.0,
+    "high": 35.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "包膜剂25-35份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "25-35份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0005",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": null,
+    "low": 6.0,
+    "high": 8.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "锆盐6-8份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "6-8份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0006",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": null,
+    "low": 5.0,
+    "high": 7.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "铝盐5-7份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "5-7份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0007",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": null,
+    "low": 0.3,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "消泡剂0.3-0.5份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "0.3-0.5份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0008",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:1",
+    "subject_label": "权利要求1",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": null,
+    "low": 0.4,
+    "high": 0.6,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "抗氧化剂0.4-0.6份",
+    "paragraph_ids": [],
+    "claim_number": 1,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "0.4-0.6份",
+    "citation": "权利要求1"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0009",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": 55.0,
+    "low": 55.0,
+    "high": 55.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "二氧化钛55份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "二氧化钛 55份 在权利要求1的范围 45-65份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "55份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0010",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "去离子水",
+    "name_raw": "去离子",
+    "value": 45.0,
+    "low": 45.0,
+    "high": 45.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "去离子45份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "name_alias",
+        "ok": true,
+        "message": "原文写作“去离子”，按“去离子水”归并",
+        "reference": null
+      },
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "去离子水 45份 在权利要求1的范围 40-50份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "45份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0011",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": 0.7,
+    "low": 0.7,
+    "high": 0.7,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "分散剂0.7份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "分散剂 0.7份 在权利要求1的范围 0.5-0.9份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.7份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0012",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": 30.0,
+    "low": 30.0,
+    "high": 30.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "包膜剂30份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "包膜剂 30份 在权利要求1的范围 25-35份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "30份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0013",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": 7.0,
+    "low": 7.0,
+    "high": 7.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "锆盐7份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "锆盐 7份 在权利要求1的范围 6-8份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "7份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0014",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "铝盐6份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "铝盐 6份 在权利要求1的范围 5-7份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "6份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0015",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": 0.4,
+    "low": 0.4,
+    "high": 0.4,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "消泡剂0.4份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "消泡剂 0.4份 在权利要求1的范围 0.3-0.5份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.4份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0016",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:2",
+    "subject_label": "权利要求2",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": 0.5,
+    "low": 0.5,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "抗氧化剂0.5份",
+    "paragraph_ids": [],
+    "claim_number": 2,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "抗氧化剂 0.5份 在权利要求1的范围 0.4-0.6份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.5份",
+    "citation": "权利要求2"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0017",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": 45.0,
+    "low": 45.0,
+    "high": 45.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "二氧化钛45份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "二氧化钛 45份 在权利要求1的范围 45-65份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "45份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0018",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "去离子水",
+    "name_raw": null,
+    "value": 40.0,
+    "low": 40.0,
+    "high": 40.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "去离子水40份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "去离子水 40份 在权利要求1的范围 40-50份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "40份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0019",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": 0.5,
+    "low": 0.5,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "分散剂0.5份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "分散剂 0.5份 在权利要求1的范围 0.5-0.9份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.5份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0020",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": 25.0,
+    "low": 25.0,
+    "high": 25.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "包膜剂25份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "包膜剂 25份 在权利要求1的范围 25-35份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "25份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0021",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "锆盐6份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "锆盐 6份 在权利要求1的范围 6-8份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "6份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0022",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "铝盐5份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "铝盐 5份 在权利要求1的范围 5-7份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "5份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0023",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": 0.3,
+    "low": 0.3,
+    "high": 0.3,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "消泡剂0.3份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "消泡剂 0.3份 在权利要求1的范围 0.3-0.5份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.3份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0024",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:3",
+    "subject_label": "权利要求3",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": 0.4,
+    "low": 0.4,
+    "high": 0.4,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "抗氧化剂0.4份",
+    "paragraph_ids": [],
+    "claim_number": 3,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "抗氧化剂 0.4份 在权利要求1的范围 0.4-0.6份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.4份",
+    "citation": "权利要求3"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0025",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": 65.0,
+    "low": 65.0,
+    "high": 65.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "二氧化钛65份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "二氧化钛 65份 在权利要求1的范围 45-65份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "65份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0026",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "去离子水",
+    "name_raw": null,
+    "value": 50.0,
+    "low": 50.0,
+    "high": 50.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "去离子水50份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "去离子水 50份 在权利要求1的范围 40-50份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "50份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0027",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": 0.9,
+    "low": 0.9,
+    "high": 0.9,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "分散剂0.9份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "分散剂 0.9份 在权利要求1的范围 0.5-0.9份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.9份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0028",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": 35.0,
+    "low": 35.0,
+    "high": 35.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "包膜剂35份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "包膜剂 35份 在权利要求1的范围 25-35份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "35份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0029",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": 8.0,
+    "low": 8.0,
+    "high": 8.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "锆盐8份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "锆盐 8份 在权利要求1的范围 6-8份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "8份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0030",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": 7.0,
+    "low": 7.0,
+    "high": 7.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "铝盐7份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "铝盐 7份 在权利要求1的范围 5-7份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "7份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0031",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": 0.5,
+    "low": 0.5,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "消泡剂0.5份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "消泡剂 0.5份 在权利要求1的范围 0.3-0.5份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.5份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0032",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "claim:4",
+    "subject_label": "权利要求4",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": 0.6,
+    "low": 0.6,
+    "high": 0.6,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": null,
+    "qualifier": null,
+    "evidence": "抗氧化剂0.6份",
+    "paragraph_ids": [],
+    "claim_number": 4,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "抗氧化剂 0.6份 在权利要求1的范围 0.4-0.6份 内",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.6份",
+    "citation": "权利要求4"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0033",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "option",
+    "subject": "claim:5",
+    "subject_label": "权利要求5",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": null,
+    "text_value": "聚乙二醇、三聚磷酸钠、六偏磷酸钠、焦磷酸钠",
+    "options": [
+      "聚乙二醇",
+      "三聚磷酸钠",
+      "六偏磷酸钠",
+      "焦磷酸钠"
+    ],
+    "step": null,
+    "qualifier": null,
+    "evidence": "所述分散剂为聚乙二醇、三聚磷酸钠、六偏磷酸钠或焦磷酸钠",
+    "paragraph_ids": [],
+    "claim_number": 5,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "聚乙二醇、三聚磷酸钠、六偏磷酸钠、焦磷酸钠",
+    "citation": "权利要求5"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0034",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "option",
+    "subject": "claim:5",
+    "subject_label": "权利要求5",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": null,
+    "text_value": "氧化硅、氧化铝、氧化锆",
+    "options": [
+      "氧化硅",
+      "氧化铝",
+      "氧化锆"
+    ],
+    "step": null,
+    "qualifier": null,
+    "evidence": "所述包膜剂为氧化硅、氧化铝、氧化锆中的一种或多种的组合",
+    "paragraph_ids": [],
+    "claim_number": 5,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "氧化硅、氧化铝、氧化锆",
+    "citation": "权利要求5"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0035",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "option",
+    "subject": "claim:6",
+    "subject_label": "权利要求6",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": null,
+    "text_value": "磷酸三丁酯、磷酸酯",
+    "options": [
+      "磷酸三丁酯",
+      "磷酸酯"
+    ],
+    "step": null,
+    "qualifier": null,
+    "evidence": "所述消泡剂为磷酸三丁酯或磷酸酯",
+    "paragraph_ids": [],
+    "claim_number": 6,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "磷酸三丁酯、磷酸酯",
+    "citation": "权利要求6"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0036",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "option",
+    "subject": "claim:7",
+    "subject_label": "权利要求7",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": null,
+    "low": null,
+    "high": null,
+    "unit": null,
+    "text_value": "2,6-二叔丁基甲酚、丁基羟基茴香醚、叔丁基对苯二酚",
+    "options": [
+      "2,6-二叔丁基甲酚",
+      "丁基羟基茴香醚",
+      "叔丁基对苯二酚"
+    ],
+    "step": null,
+    "qualifier": null,
+    "evidence": "所述抗氧化剂为2，6-二叔丁基甲酚、丁基羟基茴香醚或叔丁基对苯二酚",
+    "paragraph_ids": [],
+    "claim_number": 7,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "2,6-二叔丁基甲酚、丁基羟基茴香醚、叔丁基对苯二酚",
+    "citation": "权利要求7"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0037",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "温度",
+    "name_raw": null,
+    "value": null,
+    "low": 50.0,
+    "high": 80.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "温度设为50℃-80℃",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "50-80℃",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0038",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "转速",
+    "name_raw": null,
+    "value": null,
+    "low": 150.0,
+    "high": 250.0,
+    "unit": "rpm",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "转速设为150-250转/分钟",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "150-250rpm",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0039",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": null,
+    "low": 10.0,
+    "high": 20.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "搅拌时间为10-20分钟",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "10-20min",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0040",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "研磨时间",
+    "name_raw": null,
+    "value": null,
+    "low": 15.0,
+    "high": 25.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S2",
+    "qualifier": null,
+    "evidence": "研磨15-25分钟",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "15-25min",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0041",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "温度",
+    "name_raw": null,
+    "value": null,
+    "low": 30.0,
+    "high": 40.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "温度控制在30℃-40℃",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "30-40℃",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0042",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": null,
+    "low": 10.0,
+    "high": 20.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "搅拌时间为10-20分钟",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "10-20min",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0043",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": null,
+    "low": 5.0,
+    "high": 7.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "锆盐",
+    "evidence": "搅拌5-7分钟时，缓慢加入锆盐",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "5-7min",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0044",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "pH",
+    "name_raw": null,
+    "value": null,
+    "low": 5.0,
+    "high": 7.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入锆盐后",
+    "evidence": "pH值调节至5-7",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "5-7",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0045",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": null,
+    "low": 13.0,
+    "high": 17.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "铝盐",
+    "evidence": "搅拌至13-17分钟时，缓慢加入铝盐",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "13-17min",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0046",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "claim:8",
+    "subject_label": "权利要求8",
+    "name": "pH",
+    "name_raw": null,
+    "value": null,
+    "low": 4.0,
+    "high": 6.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入铝盐后",
+    "evidence": "pH值调节至4-6",
+    "paragraph_ids": [],
+    "claim_number": 8,
+    "table_id": null,
+    "pages": [
+      2
+    ],
+    "extractor": "patent_rules",
+    "checks": [],
+    "display_value": "4-6",
+    "citation": "权利要求8"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0047",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": 55.0,
+    "low": 55.0,
+    "high": 55.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "55份二氧化钛",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 二氧化钛 55份 在权利要求1的范围 45-65份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "55份",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0048",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "去离子水",
+    "name_raw": null,
+    "value": 45.0,
+    "low": 45.0,
+    "high": 45.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "45份去离子水",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 去离子水 45份 在权利要求1的范围 40-50份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "45份",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0049",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": 0.7,
+    "low": 0.7,
+    "high": 0.7,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.7份分散剂",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 分散剂 0.7份 在权利要求1的范围 0.5-0.9份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.7份",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0050",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": 0.4,
+    "low": 0.4,
+    "high": 0.4,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.4份消泡剂",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 消泡剂 0.4份 在权利要求1的范围 0.3-0.5份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.4份",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0051",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": 0.5,
+    "low": 0.5,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.5份抗氧化剂",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 抗氧化剂 0.5份 在权利要求1的范围 0.4-0.6份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.5份",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0052",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "温度",
+    "name_raw": null,
+    "value": 65.0,
+    "low": 65.0,
+    "high": 65.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "温度设为65℃",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 温度 65℃ 在权利要求8的范围 50-80℃ 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "65℃",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0053",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "转速",
+    "name_raw": null,
+    "value": 200.0,
+    "low": 200.0,
+    "high": 200.0,
+    "unit": "rpm",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "转速设为200转/分钟",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 转速 200rpm 在权利要求8的范围 150-250rpm 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "200rpm",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0054",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": 15.0,
+    "low": 15.0,
+    "high": 15.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "搅拌时间为15分钟",
+    "paragraph_ids": [
+      "0026"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 搅拌时间 15min 在权利要求8的范围 10-20min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "15min",
+    "citation": "说明书[0026]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0055",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "研磨时间",
+    "name_raw": null,
+    "value": 20.0,
+    "low": 20.0,
+    "high": 20.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S2",
+    "qualifier": null,
+    "evidence": "研磨20分钟",
+    "paragraph_ids": [
+      "0027"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S2 研磨时间 20min 在权利要求8的范围 15-25min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "20min",
+    "citation": "说明书[0027]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0056",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": 30.0,
+    "low": 30.0,
+    "high": 30.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "30份包膜剂",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 包膜剂 30份 在权利要求1的范围 25-35份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "30份",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0057",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": 7.0,
+    "low": 7.0,
+    "high": 7.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "7份锆盐",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 锆盐 7份 在权利要求1的范围 6-8份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "7份",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0058",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "6份铝盐",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 铝盐 6份 在权利要求1的范围 5-7份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "6份",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0059",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "温度",
+    "name_raw": null,
+    "value": 35.0,
+    "low": 35.0,
+    "high": 35.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "温度控制在35℃",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 温度 35℃ 在权利要求8的范围 30-40℃ 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "35℃",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0060",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": 15.0,
+    "low": 15.0,
+    "high": 15.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "搅拌时间为15分钟",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 搅拌时间 15min 在权利要求8的范围 10-20min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "15min",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0061",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "锆盐",
+    "evidence": "搅拌6分钟时，缓慢加入7份锆盐",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 锆盐加入时间 6min 在权利要求8的范围 5-7min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "6min",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0062",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "pH",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入锆盐后",
+    "evidence": "pH值调节至6",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 加入锆盐后 pH 6 在权利要求8的范围 5-7 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "6",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0063",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": 15.0,
+    "low": 15.0,
+    "high": 15.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "铝盐",
+    "evidence": "搅拌至15分钟时，缓慢加入6份铝盐",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 铝盐加入时间 15min 在权利要求8的范围 13-17min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "15min",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0064",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E1",
+    "subject_label": "实施例1",
+    "name": "pH",
+    "name_raw": null,
+    "value": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入铝盐后",
+    "evidence": "pH值调节至5",
+    "paragraph_ids": [
+      "0028"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      4
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 加入铝盐后 pH 5 在权利要求8的范围 4-6 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "5",
+    "citation": "说明书[0028]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0065",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": 45.0,
+    "low": 45.0,
+    "high": 45.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "45份二氧化钛",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 二氧化钛 45份 在权利要求1的范围 45-65份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "45份",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0066",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "去离子水",
+    "name_raw": null,
+    "value": 40.0,
+    "low": 40.0,
+    "high": 40.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "40份去离子水",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 去离子水 40份 在权利要求1的范围 40-50份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "40份",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0067",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": 0.5,
+    "low": 0.5,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.5份分散剂",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 分散剂 0.5份 在权利要求1的范围 0.5-0.9份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.5份",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0068",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": 0.3,
+    "low": 0.3,
+    "high": 0.3,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.3份消泡剂",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 消泡剂 0.3份 在权利要求1的范围 0.3-0.5份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.3份",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0069",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": 0.4,
+    "low": 0.4,
+    "high": 0.4,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.4份抗氧化剂",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 抗氧化剂 0.4份 在权利要求1的范围 0.4-0.6份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.4份",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0070",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "温度",
+    "name_raw": null,
+    "value": 50.0,
+    "low": 50.0,
+    "high": 50.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "温度设为50℃",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 温度 50℃ 在权利要求8的范围 50-80℃ 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "50℃",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0071",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "转速",
+    "name_raw": null,
+    "value": 150.0,
+    "low": 150.0,
+    "high": 150.0,
+    "unit": "rpm",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "转速设为150转/分钟",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 转速 150rpm 在权利要求8的范围 150-250rpm 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "150rpm",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0072",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": 10.0,
+    "low": 10.0,
+    "high": 10.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "搅拌时间为10分钟",
+    "paragraph_ids": [
+      "0031"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 搅拌时间 10min 在权利要求8的范围 10-20min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "10min",
+    "citation": "说明书[0031]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0073",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "研磨时间",
+    "name_raw": null,
+    "value": 15.0,
+    "low": 15.0,
+    "high": 15.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S2",
+    "qualifier": null,
+    "evidence": "研磨15分钟",
+    "paragraph_ids": [
+      "0032"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S2 研磨时间 15min 在权利要求8的范围 15-25min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "15min",
+    "citation": "说明书[0032]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0074",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": 25.0,
+    "low": 25.0,
+    "high": 25.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "25份包膜剂",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 包膜剂 25份 在权利要求1的范围 25-35份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "25份",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0075",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "6份锆盐",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 锆盐 6份 在权利要求1的范围 6-8份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "6份",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0076",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "5份铝盐",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 铝盐 5份 在权利要求1的范围 5-7份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "5份",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0077",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "温度",
+    "name_raw": null,
+    "value": 30.0,
+    "low": 30.0,
+    "high": 30.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "温度控制在30℃",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 温度 30℃ 在权利要求8的范围 30-40℃ 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "30℃",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0078",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": 10.0,
+    "low": 10.0,
+    "high": 10.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "搅拌时间为10分钟",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 搅拌时间 10min 在权利要求8的范围 10-20min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "10min",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0079",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "锆盐",
+    "evidence": "搅拌5分钟时，缓慢加入6份锆盐",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 锆盐加入时间 5min 在权利要求8的范围 5-7min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "5min",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0080",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "pH",
+    "name_raw": null,
+    "value": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入锆盐后",
+    "evidence": "pH值调节至5",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 加入锆盐后 pH 5 在权利要求8的范围 5-7 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "5",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0081",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": 13.0,
+    "low": 13.0,
+    "high": 13.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "铝盐",
+    "evidence": "搅拌至13分钟时，缓慢加入5份铝盐",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 铝盐加入时间 13min 在权利要求8的范围 13-17min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "13min",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0082",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E2",
+    "subject_label": "实施例2",
+    "name": "pH",
+    "name_raw": null,
+    "value": 4.0,
+    "low": 4.0,
+    "high": 4.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入铝盐后",
+    "evidence": "pH值调节至4",
+    "paragraph_ids": [
+      "0033"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 加入铝盐后 pH 4 在权利要求8的范围 4-6 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "4",
+    "citation": "说明书[0033]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0083",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "二氧化钛",
+    "name_raw": null,
+    "value": 65.0,
+    "low": 65.0,
+    "high": 65.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "65份二氧化钛",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 二氧化钛 65份 在权利要求1的范围 45-65份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "65份",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0084",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "去离子水",
+    "name_raw": null,
+    "value": 50.0,
+    "low": 50.0,
+    "high": 50.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "50份去离子水",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 去离子水 50份 在权利要求1的范围 40-50份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "50份",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0085",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "分散剂",
+    "name_raw": null,
+    "value": 0.9,
+    "low": 0.9,
+    "high": 0.9,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.9份分散剂",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 分散剂 0.9份 在权利要求1的范围 0.5-0.9份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.9份",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0086",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "消泡剂",
+    "name_raw": null,
+    "value": 0.5,
+    "low": 0.5,
+    "high": 0.5,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.5份消泡剂",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 消泡剂 0.5份 在权利要求1的范围 0.3-0.5份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.5份",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0087",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "抗氧化剂",
+    "name_raw": null,
+    "value": 0.6,
+    "low": 0.6,
+    "high": 0.6,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "0.6份抗氧化剂",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 抗氧化剂 0.6份 在权利要求1的范围 0.4-0.6份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "0.6份",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0088",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "温度",
+    "name_raw": null,
+    "value": 80.0,
+    "low": 80.0,
+    "high": 80.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "温度设为80℃",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 温度 80℃ 在权利要求8的范围 50-80℃ 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "80℃",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0089",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "转速",
+    "name_raw": null,
+    "value": 250.0,
+    "low": 250.0,
+    "high": 250.0,
+    "unit": "rpm",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "转速设为250转/分钟",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 转速 250rpm 在权利要求8的范围 150-250rpm 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "250rpm",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0090",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": 20.0,
+    "low": 20.0,
+    "high": 20.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S1",
+    "qualifier": null,
+    "evidence": "搅拌时间为20分钟",
+    "paragraph_ids": [
+      "0036"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S1 搅拌时间 20min 在权利要求8的范围 10-20min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "20min",
+    "citation": "说明书[0036]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0091",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "研磨时间",
+    "name_raw": null,
+    "value": 25.0,
+    "low": 25.0,
+    "high": 25.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S2",
+    "qualifier": null,
+    "evidence": "研磨25分钟",
+    "paragraph_ids": [
+      "0037"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S2 研磨时间 25min 在权利要求8的范围 15-25min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "25min",
+    "citation": "说明书[0037]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0092",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "包膜剂",
+    "name_raw": null,
+    "value": 35.0,
+    "low": 35.0,
+    "high": 35.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "35份包膜剂",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 包膜剂 35份 在权利要求1的范围 25-35份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "35份",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0093",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "锆盐",
+    "name_raw": null,
+    "value": 8.0,
+    "low": 8.0,
+    "high": 8.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "8份锆盐",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 锆盐 8份 在权利要求1的范围 6-8份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "8份",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0094",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "component",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "铝盐",
+    "name_raw": null,
+    "value": 7.0,
+    "low": 7.0,
+    "high": 7.0,
+    "unit": "份",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "7份铝盐",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 铝盐 7份 在权利要求1的范围 5-7份 内",
+        "reference": "权利要求1"
+      },
+      {
+        "rule": "complete_formulation",
+        "ok": true,
+        "message": "包含权利要求1列出的全部 8 种组分",
+        "reference": "权利要求1"
+      }
+    ],
+    "display_value": "7份",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0095",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "温度",
+    "name_raw": null,
+    "value": 40.0,
+    "low": 40.0,
+    "high": 40.0,
+    "unit": "℃",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "温度控制在40℃",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 温度 40℃ 在权利要求8的范围 30-40℃ 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "40℃",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0096",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "搅拌时间",
+    "name_raw": null,
+    "value": 20.0,
+    "low": 20.0,
+    "high": 20.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": null,
+    "evidence": "搅拌时间为20分钟",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 搅拌时间 20min 在权利要求8的范围 10-20min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "20min",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0097",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": 7.0,
+    "low": 7.0,
+    "high": 7.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "锆盐",
+    "evidence": "搅拌7分钟时，缓慢加入8份锆盐",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 锆盐加入时间 7min 在权利要求8的范围 5-7min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "7min",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0098",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "pH",
+    "name_raw": null,
+    "value": 7.0,
+    "low": 7.0,
+    "high": 7.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入锆盐后",
+    "evidence": "pH值调节至7",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 加入锆盐后 pH 7 在权利要求8的范围 5-7 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "7",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0099",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "加入时间",
+    "name_raw": null,
+    "value": 17.0,
+    "low": 17.0,
+    "high": 17.0,
+    "unit": "min",
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "铝盐",
+    "evidence": "搅拌至17分钟时，缓慢加入7份铝盐",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 铝盐加入时间 17min 在权利要求8的范围 13-17min 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "17min",
+    "citation": "说明书[0038]"
+  },
+  {
+    "id": "doc_29b35b102e3d-f0100",
+    "doc_id": "doc_29b35b102e3d",
+    "kind": "parameter",
+    "subject": "E3",
+    "subject_label": "实施例3",
+    "name": "pH",
+    "name_raw": null,
+    "value": 6.0,
+    "low": 6.0,
+    "high": 6.0,
+    "unit": null,
+    "text_value": null,
+    "options": [],
+    "step": "S3",
+    "qualifier": "加入铝盐后",
+    "evidence": "pH值调节至6",
+    "paragraph_ids": [
+      "0038"
+    ],
+    "claim_number": null,
+    "table_id": null,
+    "pages": [
+      5
+    ],
+    "extractor": "patent_rules",
+    "checks": [
+      {
+        "rule": "within_claimed_range",
+        "ok": true,
+        "message": "S3 加入铝盐后 pH 6 在权利要求8的范围 4-6 内",
+        "reference": "权利要求8"
+      }
+    ],
+    "display_value": "6",
+    "citation": "说明书[0038]"
+  }
+]

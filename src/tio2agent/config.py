@@ -52,7 +52,7 @@ class Settings(BaseSettings):
     upload_chunk_size: int = Field(1024 * 1024, gt=0)
 
     # Background ingestion
-    ingest_workers: int = Field(2, ge=1)
+    ingest_workers: int = Field(2, ge=1)               # 后台导入 worker 数量
 
     # OCR for image regions and scanned pages (off by default, so no GPU is needed)
     ocr_backend: OcrBackend = OcrBackend.NONE
@@ -60,35 +60,35 @@ class Settings(BaseSettings):
     ocr_timeout_s: float = Field(300.0, gt=0)
 
     # Chunking and search
-    chunk_max_chars: int = Field(600, ge=100)
-    search_top_k: int = Field(8, ge=1, le=50)
-    search_rrf_k: int = Field(60, ge=1)
+    chunk_max_chars: int = Field(600, ge=100)          # 每个块的最大字符数
+    search_top_k: int = Field(8, ge=1, le=50)          # 搜索返回的 top k 个结果
+    search_rrf_k: int = Field(60, ge=1)                # RRF 算法的平滑常数 k 值
 
     # Embeddings (optional; without them search is BM25 only)
     embedding_backend: EmbeddingBackend = EmbeddingBackend.NONE
     embedding_base_url: str = "http://localhost:11434/v1"
-    embedding_model: str = "bge-m3"
-    embedding_api_key: str | None = None
-    embedding_batch_size: int = Field(32, ge=1)
-    embedding_timeout_s: float = Field(60.0, gt=0)
+    embedding_model: str = "bge-m3"                     # embedding 模型名称
+    embedding_api_key: str | None = None                # embedding 模型 API key
+    embedding_batch_size: int = Field(32, ge=1)         # 每批 embedding 的大小
+    embedding_timeout_s: float = Field(60.0, gt=0)      # embedding 模型请求超时时间
 
     # Reranking (optional; a cross-encoder re-scores the top fused candidates)
     rerank_backend: RerankBackend = RerankBackend.NONE
-    rerank_base_url: str = "http://localhost:8001/v1"  # not 8000: that is this app
-    rerank_model: str = "BAAI/bge-reranker-v2-m3"
-    rerank_api_key: str | None = None
-    rerank_candidates: int = Field(30, ge=2, le=200)
-    rerank_max_chars: int = Field(1500, ge=100)
-    rerank_timeout_s: float = Field(30.0, gt=0)
+    rerank_base_url: str = "http://localhost:8001/v1"   # not 8000: that is this app
+    rerank_model: str = "BAAI/bge-reranker-v2-m3"       # reranker 模型名称
+    rerank_api_key: str | None = None                   # reranker 模型 API key
+    rerank_candidates: int = Field(30, ge=2, le=200)    # reranking 候选数量
+    rerank_max_chars: int = Field(1500, ge=100)         # reranking 最大字符数
+    rerank_timeout_s: float = Field(30.0, gt=0)         # reranking 请求超时时间
 
     # LLM for the Agent (OpenAI-compatible chat completions with tool calling)
     llm_backend: LlmBackend = LlmBackend.NONE
     llm_base_url: str = "http://localhost:11434/v1"
-    llm_model: str = "qwen3:8b"
-    llm_api_key: str | None = None
-    llm_temperature: float = Field(0.0, ge=0, le=2)
-    llm_max_tokens: int = Field(2048, ge=64)
-    llm_timeout_s: float = Field(120.0, gt=0)
+    llm_model: str = "qwen3:8b"                         # LLM 模型名称
+    llm_api_key: str | None = None                      # LLM API key
+    llm_temperature: float = Field(0.0, ge=0, le=2)     # LLM 温度
+    llm_max_tokens: int = Field(2048, ge=64)            # LLM 最大 token 数
+    llm_timeout_s: float = Field(120.0, gt=0)           # LLM 请求超时时间
 
     # Fact extraction. llm / hybrid use the LLM above (TIO2_LLM_*), optionally with
     # another model name; without an LLM they fall back to rules.
@@ -104,12 +104,12 @@ class Settings(BaseSettings):
     extract_llm_timeout_s: float = Field(300.0, gt=0)
     # Stop asking the LLM about a document after this many failed requests in a row
     # (the rest is extracted by the rules in hybrid mode).
-    extract_llm_max_failures: int = Field(2, ge=1)
+    extract_llm_max_failures: int = Field(2, ge=1)      # LLM 抽取连续失败容忍次数
 
     # Agent loop
-    agent_max_steps: int = Field(8, ge=1, le=20)        # LLM calls per question
-    agent_history_turns: int = Field(4, ge=0, le=20)    # earlier Q&A pairs sent as context
-    agent_tool_result_chars: int = Field(6000, ge=500)  # cap on one tool result sent to the LLM
+    agent_max_steps: int = Field(8, ge=1, le=20)        # Agent 执行的最大步数
+    agent_history_turns: int = Field(4, ge=0, le=20)    # 历史问答轮数，用于作为上下文
+    agent_tool_result_chars: int = Field(6000, ge=500)  # 单个工具结果发送给 LLM 的字符数上限
 
     @property
     def max_upload_bytes(self) -> int:
